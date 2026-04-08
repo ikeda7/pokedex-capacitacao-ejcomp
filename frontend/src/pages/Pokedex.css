@@ -1,0 +1,70 @@
+.pokedex {
+  padding-top: 0.5rem;
+}
+
+.pokedex h1 {
+  color: #1a1a2e;
+  margin-bottom: 0.5rem;
+}
+
+.pokedex-count {
+  color: #888;
+  margin-bottom: 1.5rem;
+}
+
+.pokedex-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+.pokedex-card {
+  background: #f9f9f9;
+  border-radius: 10px;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.pokedex-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.pokedex-card a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.75rem 0.5rem;
+  text-decoration: none;
+  color: #333;
+  gap: 0.25rem;
+}
+
+.pokedex-card img {
+  width: 72px;
+  height: 72px;
+  image-rendering: pixelated;
+}
+
+.pokedex-card span {
+  font-size: 0.7rem;
+  color: #aaa;
+}
+
+.pokedex-card strong {
+  font-size: 0.8rem;
+  text-transform: capitalize;
+  text-align: center;
+}
+
+.status {
+  text-align: center;
+  padding: 3rem;
+  font-size: 1.1rem;
+  color: #666;
+}
+
+.status.error {
+  color: #cc0000;
+}

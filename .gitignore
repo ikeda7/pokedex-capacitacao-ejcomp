@@ -1,0 +1,10 @@
+# Claude
+.claude/
+CLAUDE.md
+
+# Docs internos
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
