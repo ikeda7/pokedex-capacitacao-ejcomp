@@ -46,6 +46,7 @@ export default function Pokedex() {
                   src={`https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${id}.png`}
                   alt={p.name}
                   loading="lazy"
+                  onError={(e) => { e.target.src = 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poke-ball.png'; }}
                 />
                 <span>#{id.padStart(4, '0')}</span>
                 <strong>{p.name}</strong>
